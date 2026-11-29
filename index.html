@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shantil Khadatkar: Android, Linux and webOS tools</title>
+<meta name="description" content="Shantil Khadatkar builds tools for rooted smart TVs, Android phones and Linux desktops. Projects, screenshots and live demos.">
+<meta property="og:title" content="Shantil Khadatkar">
+<meta property="og:description" content="I root smart TVs, phones and Linux machines, then build the tools I wish they came with.">
+<meta property="og:image" content="https://shantil-k.github.io/img/og.png">
+<meta property="og:url" content="https://shantil-k.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#shelf">Skip to projects</a>
+
+<header class="top">
+  <div class="wrap">
+    <p class="mark">Shantil Khadatkar</p>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/Shantil-K">GitHub</a>
+      <a href="#all">All projects</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="intro wrap">
+    <h1>I root smart TVs, phones and Linux machines, then build the tools I wish they came with.</h1>
+    <p class="lede">Home-screen launchers and ad patchers for LG webOS TVs, sync and firmware tools for Android, a task manager for Linux, and the occasional AI or web app. Based in Mumbai, open to Android, Linux and systems roles.</p>
+  </section>
+
+  <section class="shelf-zone" aria-labelledby="shelf-h">
+    <div class="wrap">
+      <div class="shelf-head">
+        <h2 id="shelf-h">Featured work</h2>
+        <p class="hint" id="hint">Use the arrow keys like a TV remote, or click a tile.</p>
+      </div>
+
+      <div class="shelf" id="shelf" role="tablist" aria-labelledby="shelf-h" aria-describedby="hint">
+        <span class="frame" aria-hidden="true"></span>
+
+        <button class="tile" role="tab" id="t-openlauncher" aria-controls="panel" aria-selected="true" tabindex="0" data-key="openlauncher">
+          <img src="img/openlauncher.webp" alt="" width="1200" height="675" loading="eager">
+          <span class="t-name">OpenLauncher</span>
+          <span class="t-kind">webOS TV launcher</span>
+        </button>
+        <button class="tile" role="tab" id="t-roster" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="roster">
+          <img src="img/smart-roster.webp" alt="" width="1200" height="760">
+          <span class="t-name">Smart Roster</span>
+          <span class="t-kind">Shift planner, live demo</span>
+        </button>
+        <button class="tile" role="tab" id="t-taskscope" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="taskscope">
+          <img src="img/taskscope.webp" alt="" width="1200" height="717">
+          <span class="t-name">Taskscope</span>
+          <span class="t-kind">Linux task manager</span>
+        </button>
+        <button class="tile" role="tab" id="t-hotsoff" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="hotsoff">
+          <img src="img/hotsoff.webp" alt="" width="966" height="503">
+          <span class="t-name">HotsOff &amp; DisnOff</span>
+          <span class="t-kind">webOS app patchers</span>
+        </button>
+        <button class="tile type-tile" role="tab" id="t-pdfkernel" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="pdfkernel">
+          <span class="t-art" aria-hidden="true">pdf<br>kernel</span>
+          <span class="t-name">PDF-Kernel</span>
+          <span class="t-kind">Rust engine for PDF Q&amp;A</span>
+        </button>
+        <button class="tile type-tile" role="tab" id="t-omnisync" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="omnisync">
+          <span class="t-art" aria-hidden="true">omni<br>sync</span>
+          <span class="t-name">OmniSync</span>
+          <span class="t-kind">Android two-way sync</span>
+        </button>
+        <button class="tile" role="tab" id="t-frija" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="frija">
+          <img src="img/frija.webp" alt="" width="772" height="879">
+          <span class="t-name">Frija for Linux</span>
+          <span class="t-kind">Samsung firmware tool</span>
+        </button>
+        <button class="tile" role="tab" id="t-vibeplay" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="vibeplay">
+          <img src="img/vibeplay.webp" alt="" width="1200" height="750">
+          <span class="t-name">VibePlay</span>
+          <span class="t-kind">Music player, live demo</span>
+        </button>
+      </div>
+
+      <article class="panel" id="panel" role="tabpanel" aria-labelledby="t-openlauncher" aria-live="polite"><noscript><div class="body"><p>Turn on JavaScript to see project details here, or use the full list below.</p></div></noscript></article>
+    </div>
+  </section>
+
+  <!-- Panel contents, one per tile. Copied into #panel by main.js; the first one is shown without JS. -->
+  <div hidden id="details">
+    <div data-for="openlauncher">
+      <h3>OpenLauncher</h3>
+      <p>A replacement home screen for LG TVs running webOS. It has video and photo wallpapers, folders, your own icons, and a settings screen that previews every change live. Everything works from the remote.</p>
+      <p>Built in plain JavaScript so it stays fast on TV hardware. Tested on an LG C2, and the most-starred project here.</p>
+      <ul class="facts"><li>JavaScript</li><li>webOS 6+</li><li>GPL-3.0</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/OpenLauncher">Source code</a><a href="https://github.com/Shantil-K/OpenLauncher/releases/latest">Download</a></p>
+    </div>
+    <div data-for="roster">
+      <h3>Smart Roster</h3>
+      <p>Plans a month of shifts for a 34-person operations team covering 22 brands. Every brand has its own opening days and minimum staff. When cover breaks, it explains the gap in plain English and offers fixes it has already tested, which apply in one click.</p>
+      <p>The scheduler is pure Python with unit tests. A what-if view shows the impact of one person's absence before anything is saved.</p>
+      <ul class="facts"><li>FastAPI</li><li>React + TypeScript</li><li>SQLite</li></ul>
+      <p class="links"><a href="https://smart-roster-qf2a.onrender.com">Try the live demo</a><a href="https://github.com/Shantil-K/smart-roster">Source code</a></p>
+      <p class="note">The demo runs on a free server, so the first load can take about 30 seconds.</p>
+    </div>
+    <div data-for="taskscope">
+      <h3>Taskscope</h3>
+      <p>A fast task manager and system monitor for Linux: processes, performance graphs, services, startup apps, installed apps, drivers and disk usage.</p>
+      <p>It reads <code>/proc</code> and <code>/sys</code> directly instead of relying on desktop-specific tools, so it behaves the same on any distribution.</p>
+      <ul class="facts"><li>Python</li><li>Qt</li><li>GPL-3.0</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/Taskscope">Source code</a><a href="https://github.com/Shantil-K/Taskscope/releases/latest">Download</a></p>
+    </div>
+    <div data-for="hotsoff">
+      <h3>HotsOff and DisnOff</h3>
+      <p>Patches for the stock Hotstar and Disney+ apps on rooted LG TVs. Both remove pre-roll, mid-roll and pause ads. HotsOff also requests live streams without stitched-in ads, hides the upsell buttons and blocks third-party telemetry.</p>
+      <p>Because the installed app itself is patched, every way of opening it, including the remote's shortcut tile, gets the cleaned-up version.</p>
+      <ul class="facts"><li>JavaScript</li><li>Reverse engineering</li><li>webOS</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/HotsOff">HotsOff</a><a href="https://github.com/Shantil-K/DisnOff">DisnOff</a></p>
+    </div>
+    <div data-for="pdfkernel">
+      <h3>PDF-Kernel</h3>
+      <p>A Rust engine that summarises PDFs and answers questions about them, citing the page each answer came from. It switches between Groq, Gemini and a local LM Studio model when one fails, and rotates API keys.</p>
+      <p>It has no UI of its own. Other apps use it through a C library, JSON over stdin, or an optional HTTP API, and a Tauri desktop app is included.</p>
+      <ul class="facts"><li>Rust</li><li>BM25 retrieval</li><li>Tauri</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/PDF-Kernel">Source code</a></p>
+    </div>
+    <div data-for="omnisync">
+      <h3>OmniSync</h3>
+      <p>Two-way sync for Android through any WebDAV server or synced folder, with no vendor cloud. Only changed files move, and conflicting edits are both kept.</p>
+      <p>With root, it merges Samsung Notes note by note between devices, which the ported Notes app can't do on its own.</p>
+      <ul class="facts"><li>Kotlin</li><li>WebDAV</li><li>Root optional</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/OmniSync">Source code</a><a href="https://github.com/Shantil-K/OmniSync/releases/latest">Download</a></p>
+    </div>
+    <div data-for="frija">
+      <h3>Frija for Linux</h3>
+      <p>Downloads official Samsung firmware for a connected phone, straight from Samsung's servers. A Python port of the Windows-only Frija, as a command-line tool and a GTK app.</p>
+      <ul class="facts"><li>Python</li><li>GTK</li><li>Linux and Windows</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/frija-gtk">GTK app</a><a href="https://github.com/Shantil-K/frija-cli">Command-line tool</a></p>
+    </div>
+    <div data-for="vibeplay">
+      <h3>VibePlay</h3>
+      <p>A music player built on the iTunes top 50 chart. Browse the chart, play 30-second previews and save songs to a playlist.</p>
+      <ul class="facts"><li>React</li><li>Tailwind CSS</li></ul>
+      <p class="links"><a href="https://vibeplays.netlify.app">Try the live demo</a><a href="https://github.com/Shantil-K/VibePlay">Source code</a></p>
+    </div>
+  </div>
+
+  <section class="index wrap" id="all" aria-labelledby="all-h">
+    <h2 id="all-h">Everything else</h2>
+    <div class="cols">
+      <div>
+        <h3>webOS TV homebrew</h3>
+        <ul>
+          <li><a href="https://github.com/Shantil-K/IR-Binder">IR-Binder</a>Teach the TV any IR remote and bind its buttons to apps, volume or shell commands.</li>
+          <li><a href="https://github.com/Shantil-K/LoginKeeper">LoginKeeper</a>Backs up web-app sign-ins and restores them when the TV wipes them.</li>
+          <li><a href="https://github.com/Shantil-K/WebOS-Homebrew-Fork">webOS Dev Manager fork</a>Adds an Updates tab that keeps homebrew apps current from their GitHub links.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Android</h3>
+        <ul>
+          <li><a href="https://github.com/Shantil-K/android-adb-nativelinux-dashboard">ADB Linux Dashboard</a>GTK dashboard for ADB and scrcpy with per-device profiles.</li>
+          <li><a href="https://github.com/Shantil-K/shealth-step-boost">shealth-step-boost</a>LSPosed module for Samsung Health, built for friendly step challenges.</li>
+          <li><a href="https://github.com/Shantil-K/GPhoto-Storage-Saver">GPhoto-Storage-Saver</a>Frees Google Photos quota by re-uploading through a device with free original-quality storage.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Linux desktop</h3>
+        <ul>
+          <li><a href="https://github.com/Shantil-K/Obtainit">Obtainit</a>App updater for Windows and Linux, in Rust with a Material 3 UI.</li>
+          <li><a href="https://github.com/Shantil-K/XLibre-autobuilds">XLibre-autobuilds</a>Automated XLibre builds every 12 days.</li>
+          <li><a href="https://github.com/Shantil-K/Linux_Mint_Tweaks">Linux_Mint_Tweaks</a>My Mint setup, fixes, and a clean-install backup kit.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Data, AI and coursework</h3>
+        <ul>
+          <li><a href="https://github.com/Shantil-K/oracle-dba-youtube-trending">Oracle DBA project</a>Constraints, indexing, role-based access and RMAN backups on 11 countries of YouTube data. Team project.</li>
+          <li><a href="https://github.com/Shantil-K/Local-AI-Agent-for-SME">Local AI Agent</a>Offline agent that answers staff questions from company documents.</li>
+          <li><a href="https://github.com/Shantil-K/Decentralized-Blockchain-Voting">Blockchain voting</a>Ethereum voting app with identity checks and OTP sign-in.</li>
+          <li><a href="https://github.com/Shantil-K/G-Sender-with-Servo">G-Sender with Servo</a>Offline controller for servo pen plotters.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Hiring for Android, Linux or embedded work? Reach me through <a href="https://github.com/Shantil-K">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
