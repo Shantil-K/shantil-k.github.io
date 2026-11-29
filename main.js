@@ -1,3 +1,10 @@
+// Email link, assembled here so the plain address isn't in the HTML for scrapers.
+document.querySelectorAll("a.mail").forEach(a => {
+  const addr = `${a.dataset.user}@${a.dataset.domain}`;
+  a.href = `mailto:${addr}`;
+  a.textContent = addr;
+});
+
 // Shelf: tabs with D-pad style arrow navigation and a sliding focus frame.
 (() => {
   const shelf = document.getElementById("shelf");
