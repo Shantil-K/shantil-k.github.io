@@ -1,3 +1,30 @@
+// Theme toggle: follows the system until clicked, then remembers the choice.
+(() => {
+  const btn = document.getElementById("theme");
+  const root = document.documentElement;
+  const media = matchMedia("(prefers-color-scheme: dark)");
+  const current = () => root.dataset.theme || (media.matches ? "dark" : "light");
+  const label = () => {
+    const next = current() === "dark" ? "light" : "dark";
+    btn.setAttribute("aria-label", `Switch to ${next} theme`);
+    btn.title = `Switch to ${next} theme`;
+  };
+  btn.addEventListener("click", () => {
+    const next = current() === "dark" ? "light" : "dark";
+    // Picking the same side as the system clears the override, so system changes apply again.
+    if (next === (media.matches ? "dark" : "light")) {
+      delete root.dataset.theme;
+      try { localStorage.removeItem("theme"); } catch (e) {}
+    } else {
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    }
+    label();
+  });
+  media.addEventListener("change", label);
+  label();
+})();
+
 // Email link, assembled here so the plain address isn't in the HTML for scrapers.
 document.querySelectorAll("a.mail").forEach(a => {
   const addr = `${a.dataset.user}@${a.dataset.domain}`;
