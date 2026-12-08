@@ -1,10 +1,9 @@
 /* Fonts, all self-hosted under the SIL Open Font License (fonts/OFL.txt):
-   Archivo (display, wide), Inter (body), JetBrains Mono (labels) */
+   Space Grotesk (headings), Inter (body), JetBrains Mono (labels) */
 @font-face {
-  font-family: "Archivo";
-  src: url("fonts/archivo-latin.woff2") format("woff2");
-  font-weight: 400 800;
-  font-stretch: 62% 125%;
+  font-family: "Space Grotesk";
+  src: url("fonts/space-grotesk-latin.woff2") format("woff2");
+  font-weight: 300 700;
   font-display: swap;
 }
 @font-face {
@@ -33,11 +32,10 @@
   --art: #1B1E21;       /* backdrop behind screenshots and type tiles */
   --art-ink: #F3F4F0;
 
-  --display: "Archivo", system-ui, sans-serif;
+  --display: "Space Grotesk", system-ui, sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-  --wide: "wdth" 125;
   --step-0: 1.0625rem;
   --step-1: 1.3125rem;
   --step-2: 1.75rem;
@@ -99,7 +97,7 @@ code { font-family: var(--mono); font-size: 0.86em; background: var(--plastic); 
 /* Top bar */
 .top { border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; }
-.mark { margin: 0; font-weight: 800; font-variation-settings: var(--wide); letter-spacing: -0.01em; }
+.mark { margin: 0; font-weight: 700; letter-spacing: -0.01em; }
 .top nav { display: flex; align-items: center; gap: 1.25rem; }
 .top nav a { color: var(--ink); text-decoration: none; font-weight: 500; }
 .top nav a:hover { text-decoration: underline; }
@@ -128,19 +126,18 @@ code { font-family: var(--mono); font-size: 0.86em; background: var(--plastic); 
 .intro { padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2rem, 4vw, 3rem); }
 .intro h1 {
   margin: 0;
-  max-width: 21ch;
+  max-width: 24ch;
   font-size: var(--step-3);
-  line-height: 1.08;
-  font-weight: 800;
-  font-variation-settings: var(--wide);
-  letter-spacing: -0.02em;
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
-.lede { margin: 1.25rem 0 0; max-width: 60ch; color: var(--muted); font-size: var(--step-1); line-height: 1.5; letter-spacing: -0.011em; }
+.lede { margin: 1.25rem 0 0; max-width: 60ch; color: var(--muted); font-size: var(--step-1); line-height: 1.5; }
 
 /* Shelf */
 .shelf-zone { padding-block: 0 clamp(2.5rem, 6vw, 4rem); }
 .shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; margin-bottom: 1rem; }
-.shelf-head h2 { margin: 0; font-size: var(--step-1); font-weight: 800; font-variation-settings: var(--wide); letter-spacing: -0.01em; }
+.shelf-head h2 { margin: 0; font-size: var(--step-1); font-weight: 700; letter-spacing: -0.01em; }
 .hint { margin: 0; color: var(--muted); font-family: var(--mono); font-size: 0.8rem; }
 
 .shelf {
@@ -172,12 +169,11 @@ code { font-family: var(--mono); font-size: 0.86em; background: var(--plastic); 
   color: var(--art-ink);
   font-size: clamp(1.6rem, 3vw, 2.3rem);
   line-height: 0.92;
-  font-weight: 800;
-  font-variation-settings: var(--wide);
-  letter-spacing: -0.03em;
+  font-weight: 700;
+  letter-spacing: -0.01em;
   text-transform: lowercase;
 }
-.t-name { padding: 0.7rem 0.85rem 0; font-weight: 700; font-variation-settings: "wdth" 112; line-height: 1.2; }
+.t-name { padding: 0.7rem 0.85rem 0; font-weight: 700; line-height: 1.2; }
 .t-kind { padding: 0.2rem 0.85rem 0.85rem; color: var(--muted); font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.01em; }
 .tile[aria-selected="true"] .t-name { color: var(--ink); }
 
@@ -203,9 +199,9 @@ code { font-family: var(--mono); font-size: 0.86em; background: var(--plastic); 
 .panel .shot { border-right: 1px solid var(--line); background: var(--art); }
 .panel .shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
 .panel .shot.type { display: flex; align-items: flex-end; padding: 1.5rem; color: var(--art-ink); min-height: 260px; }
-.panel .shot.type span { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 0.9; font-weight: 800; font-variation-settings: var(--wide); letter-spacing: -0.03em; text-transform: lowercase; }
+.panel .shot.type span { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 0.9; font-weight: 700; letter-spacing: -0.01em; text-transform: lowercase; }
 .panel .body { padding: clamp(1.25rem, 3vw, 2rem); }
-.panel h3 { margin: 0 0 0.75rem; font-size: var(--step-2); line-height: 1.1; font-weight: 800; font-variation-settings: var(--wide); letter-spacing: -0.015em; }
+.panel h3 { margin: 0 0 0.75rem; font-size: var(--step-2); line-height: 1.1; font-weight: 700; letter-spacing: -0.01em; }
 .panel p { margin: 0 0 0.85rem; max-width: 60ch; }
 .facts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; padding: 0; list-style: none; }
 .facts li { border: 1px solid var(--line); padding: 0.2rem 0.55rem; font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
@@ -224,7 +220,7 @@ code { font-family: var(--mono); font-size: 0.86em; background: var(--plastic); 
 
 /* Index */
 .index { padding-block: clamp(2.5rem, 6vw, 4rem); border-top: 1px solid var(--line); }
-.index h2 { margin: 0 0 1.5rem; font-size: var(--step-2); font-weight: 800; font-variation-settings: var(--wide); letter-spacing: -0.015em; }
+.index h2 { margin: 0 0 1.5rem; font-size: var(--step-2); font-weight: 700; letter-spacing: -0.01em; }
 .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem var(--gap); }
 .cols h3 { margin: 0 0 0.5rem; padding-bottom: 0.45rem; border-bottom: 2px solid var(--ink); font-family: var(--mono); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.01em; }
 .cols ul { margin: 0; padding: 0; list-style: none; }
