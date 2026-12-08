@@ -71,12 +71,12 @@
           <span class="t-kind">Linux task manager</span>
         </button>
         <button class="tile" role="tab" id="t-hotsoff" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="hotsoff">
-          <img src="img/hotsoff.webp" alt="" width="966" height="503">
-          <span class="t-name">HotsOff &amp; DisnOff</span>
-          <span class="t-kind">webOS app patchers</span>
+          <img src="img/offfamily.webp" alt="" width="1200" height="750">
+          <span class="t-name">OffCore &amp; the Off apps</span>
+          <span class="t-kind">Ad-free streaming on webOS</span>
         </button>
-        <button class="tile type-tile" role="tab" id="t-pdfkernel" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="pdfkernel">
-          <span class="t-art" aria-hidden="true">pdf<br>kernel</span>
+        <button class="tile" role="tab" id="t-pdfkernel" aria-controls="panel" aria-selected="false" tabindex="-1" data-key="pdfkernel">
+          <img src="img/pdf-kernel.webp" alt="" width="1200" height="750">
           <span class="t-name">PDF-Kernel</span>
           <span class="t-kind">Rust engine for PDF Q&amp;A</span>
         </button>
@@ -126,11 +126,12 @@
       <p class="links"><a href="https://github.com/Shantil-K/Taskscope">Source code</a><a href="https://github.com/Shantil-K/Taskscope/releases/latest">Download</a></p>
     </div>
     <div data-for="hotsoff">
-      <h3>HotsOff and DisnOff</h3>
-      <p>Patches for the stock Hotstar and Disney+ apps on rooted LG TVs. Both remove pre-roll, mid-roll and pause ads. HotsOff also requests live streams without stitched-in ads, hides the upsell buttons and blocks third-party telemetry.</p>
-      <p>Because the installed app itself is patched, every way of opening it, including the remote's shortcut tile, gets the cleaned-up version.</p>
-      <ul class="facts"><li>JavaScript</li><li>Reverse engineering</li><li>webOS</li></ul>
-      <p class="links"><a href="https://github.com/Shantil-K/HotsOff">HotsOff</a><a href="https://github.com/Shantil-K/DisnOff">DisnOff</a></p>
+      <h3>OffCore and the Off apps</h3>
+      <p>Ad blockers for the stock streaming apps on rooted LG TVs: <b>HotsOff</b> for Hotstar, <b>DisnOff</b> for Disney+, <b>ZeeOff</b> for ZEE5 and <b>MaxOff</b> for HBO Max. They remove pre-roll, mid-roll and pause ads, hide upsell banners and block third-party telemetry.</p>
+      <p>All four are built on <b>OffCore</b>, a shared engine I forked from AmazOff. It handles the TV app, root install, autostart and the script that rewrites each app's own API traffic, so a new service only needs its own rules. Because the installed app itself is patched, even the remote's shortcut button opens the clean version.</p>
+      <ul class="facts"><li>JavaScript</li><li>Reverse engineering</li><li>webOS</li><li>Shared library</li></ul>
+      <p class="links"><a href="https://github.com/Shantil-K/OffCore">OffCore</a><a href="https://github.com/Shantil-K/HotsOff">HotsOff</a><a href="https://github.com/Shantil-K/DisnOff">DisnOff</a><a href="https://github.com/Shantil-K/ZeeOff">ZeeOff</a><a href="https://github.com/Shantil-K/MaxOff">MaxOff</a></p>
+      <p class="note">MaxOff is built from the app's code but not yet tested on a TV.</p>
     </div>
     <div data-for="pdfkernel">
       <h3>PDF-Kernel</h3>
